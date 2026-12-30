@@ -89,12 +89,11 @@ We implemented a modern, user-friendly interface:
 
 
 | Student Name | Student ID | Assigned Task |
-| **محمد مدحت محمد عبدالدايم** | 412300377 | **GUI Implementation:** Frontend design (HTML/CSS/JS), Dark Mode Dashboard, and User Experience. |
-| **محمد علاء عبد العزيز ذكي** | 412300079 | **Backend API:** FastAPI Server setup, WebSocket implementation, and Real-time data streaming. |
-| **أسامه محمد أحمد محمد** | 412300169 | **Documentation & Eval:** Problem Definition, README Documentation, and Streamlit Evaluation Dashboard. |
-| **ريناد ايمن رجب فهيم** | 412300040 | **Model Pipeline, Model Training, Testing & Validation:** Data Collection, Preprocessing, and Model Selection (YOLOv8). |
-| **منار مجدى السيد شحاته** | 412300103 | **Model Pipeline, Model Training, Testing & Validation:** Training configuration, Hyperparameter tuning, and GPU optimization. |
-| **رحمة رضا عبد العليم** | 412300036 | **Model Pipeline, Model Training, Testing & Validation:** Model Testing, Inference on unseen data, and Performance Analysis. |
+| **محمد مدحت محمد عبدالدايم** | **GUI Implementation:** Frontend design (HTML/CSS/JS), Dark Mode Dashboard, and User Experience. |
+| **محمد علاء عبدالعزيز ذكي** | **Backend API:** FastAPI Server setup, WebSocket implementation, and Real-time data streaming. |
+| **ريناد ايمن رجب فهيم** | **Model Pipeline, Model Training, Testing & Validation:** Data Collection, Preprocessing, and Model Selection (YOLOv8). |
+| **منار مجدى السيد شحاته** | **Model Pipeline, Model Training, Testing & Validation:** Training configuration, Hyperparameter tuning, and GPU optimization. |
+| **رحمه رضا عبد العليم** | **Model Pipeline, Model Training, Testing & Validation:** Model Testing, Inference on unseen data, and Performance Analysis. |
 
 
 ##  File Structure
